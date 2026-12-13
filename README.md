@@ -3,7 +3,7 @@
 A complete, client-facing portfolio website for **Quality Soil Investigation (QSI)**,
 a geotechnical service provider in Bangladesh.
 
-**Live:** https://yeasinahammed.com/QSI/
+**Live:** https://qsi-bdc.com/
 
 ## What's inside
 
